@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<object><array name="skills"><string>Java</string>
+<string>C++</string>
+<string>Python</string>
+</array>
+<object name="education"><number name="year">2024</number>
+<string name="degree">B.E.</string>
+</object>
+<string name="name">amin</string>
+<number name="age">25</number>
+<boolean name="isStudent">false</boolean>
+<null name="misc"/>
+</object>

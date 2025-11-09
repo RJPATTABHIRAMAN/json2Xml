@@ -1,0 +1,17 @@
+# Java build files
+/build/
+/out/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# If you don't want to commit the jar, uncomment:
+# /lib/json-20240303.jar

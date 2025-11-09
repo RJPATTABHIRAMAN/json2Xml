@@ -1,0 +1,8 @@
+{
+  "name": "amin",
+  "age": 25,
+  "isStudent": false,
+  "skills": ["Java", "C++", "Python"],
+  "education": { "degree": "B.E.", "year": 2024 },
+  "misc": null
+}
